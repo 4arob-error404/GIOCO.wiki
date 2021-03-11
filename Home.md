@@ -33,13 +33,36 @@ You also have a score so you can increase you're ability to play the game. Every
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/punteggio.png)
 
-but before playing you have to choose the settings, so we have created a menu.
+We have drawn different cars, so you don't get bored.
+![](https://github.com/4arob-error404/Immagini/blob/main/Ambulanza.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/giocatore.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/macchinaAzzurra.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/macchinaGialla.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/macchinaRossa.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/polizia.png)
+![](https://github.com/4arob-error404/Immagini/blob/main/Taxi.png)
+
+But before playing you have to choose the settings, so we have created a menu.
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/menu.png)
 
 You can choose two differents way to play: by using color detection or by using your keyboard arrows. You can also choose two differents difficulties: easy or hard, that change speed of the cars.
-If you don't remember your best scoore, don't warry, there is a classification, but you must have played at least five games to see her.
+If you don't remember your best score, don't worry, there is a ranking, but you must have played at least five games to see it.
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/classifica.png)
 
+If you don't like our music it's not a problem, we don't get offended, but you can turn it off.
+
+![](https://github.com/4arob-error404/Immagini/blob/main/muto.png)
+
+Choose play to start our game, hope you enjoy it!
+
+## Aims of the project
+### Objectives and possible applications.
+With our game you can train you're ability to balance. We have created it for people with physical problems like multiple sclerosis, but, in general, it can be used to help people with any other disease that weakens their balancing ability.
+The game have been created also to do physical activity without getting bored.
+When the cars get faster you also need some good reflexes that this game can help develop.
+this game cannot defeat these diseases, but it can help those affected by them.
+
+## The team
 
