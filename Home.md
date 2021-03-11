@@ -24,3 +24,7 @@ If the player get hit he lose a life.
 He has three lives, so, when he gets hit the third time he lose.
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/gameOver.png)
+
+If you're too slow don't worry! We have insert a turbo for you!
+
+![](https://github.com/4arob-error404/Immagini/blob/main/turbo.png)
