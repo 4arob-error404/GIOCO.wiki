@@ -10,4 +10,3 @@ we really liked the idea of ​​writing a video game to help the motor skills 
 ### Detailed description.
 By using the Python OpenCV library we're able to capture on the screen all the red colored objects present in the range of the camera.
 ![](file:///H:/PCTO/GitHub/immaginiReadMe/schermateVideocamera.png)
-![](https://github.com/4arob-error404/Immagini/blob/main/cespuglio1.png)
