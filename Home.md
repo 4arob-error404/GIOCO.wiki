@@ -104,7 +104,7 @@ Go to this link https://www.python.org/downloads/ and download the last version.
 if you can't download it correctly you can follow this tutorial
 https://www.aranzulla.it/come-installare-python-1210886.html 
 ### Install OpenCV an PyGame
-When python is downloaded go to the folder where your python is installed and search for a folder named Sripts (Python\Python39\Scripts). At this point you must copy the path, open your command prompt as amministrator and past the path copied. Now write those two commands:
+When python is downloaded go to the folder where your python is installed and search for a folder named Scripts (Python\Python39\Scripts). At this point you must copy the path, open your command prompt as amministrator and past the path copied. Now write those two commands:
 python -m pip install pygame --user     To install PyGame
 pip install opencv-python               To install OpenCV
 ### Run our code
