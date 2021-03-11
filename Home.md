@@ -10,3 +10,5 @@ we really liked the idea of ​​writing a video game to help the motor skills 
 ### Detailed description.
 By using the Python OpenCV library we're able to capture on the screen all the red colored objects present in the range of the camera.
 ![](https://github.com/4arob-error404/Immagini/blob/main/schermateVideocamera.png)
+The player should wear a red marker on the chest and by moving his chest left and right while he's standing on his feet he's able to move a car on the screen.
+![](https://github.com/4arob-error404/Immagini/blob/main/immagineGioco.png)
