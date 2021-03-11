@@ -99,5 +99,5 @@ Well, counting the division of tasks, it took us approximately 140 total working
 Personally we did not find great difficulties, even if being able to adapt the dimensions and positions of all the elements for the different windows was not easy.
 
 ## How to install the game
-Open SpeedHigway.exe
+Open SpeedHigway.exe.
 Enjoy our game!
