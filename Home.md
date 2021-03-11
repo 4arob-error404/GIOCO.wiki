@@ -99,16 +99,5 @@ Well, counting the division of tasks, it took us approximately 140 total working
 Personally we did not find great difficulties, even if being able to adapt the dimensions and positions of all the elements for the different windows was not easy.
 
 ## How to install the game
-### Install Python 
-Go to this link https://www.python.org/downloads/ and download the last version.
-if you can't download it correctly you can follow this tutorial
-https://www.aranzulla.it/come-installare-python-1210886.html 
-### Install OpenCV an PyGame
-When python is downloaded go to the folder where your python is installed and search for a folder named Scripts (Python\Python39\Scripts). At this point you must copy the path, open your command prompt as amministrator and past the path copied. Now write those two commands:
-python -m pip install pygame --user     To install PyGame and
-pip install opencv-python               To install OpenCV
-### Run our code
-Download our game from our repository.
-Go to the folder where you have downloaded our game and copy the path.
-Open your command prompt and write Python (path of the game) StreetHighway.py.
+Open SpeedHigway.exe
 Enjoy our game!
