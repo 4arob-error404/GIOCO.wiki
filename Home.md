@@ -35,6 +35,11 @@ You also have a score so you can increase you're ability to play the game. Every
 
 but before playing you have to choose the settings, so we have created a menu.
 
+![](https://github.com/4arob-error404/Immagini/blob/main/menu.png)
 
+You can choose two differents way to play: by using color detection or by using your keyboard arrows. You can also choose two differents difficulties: easy or hard, that change speed of the cars.
+If you don't remember your best scoore, don't warry, there is a classification, but you must have played at least five games to see her.
+
+![](https://github.com/4arob-error404/Immagini/blob/main/classifica.png)
 
 
