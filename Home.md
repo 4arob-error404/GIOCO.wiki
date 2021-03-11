@@ -65,4 +65,50 @@ When the cars get faster you also need some good reflexes that this game can hel
 this game cannot defeat these diseases, but it can help those affected by them.
 
 ## The team
+La Valle Nicolò: team leader, programmer of the game menu
+Seimandi Alessandro: programmer of the game that use keyboard arrows
+Alladio Michele: programmer of the game with color detection, github updater
+Forneris Samuele: graphic, programmer of the game menu
 
+## Technologies
+### A friendly description of the used technologies
+To create this game we have used Python: a programming language.
+Python contains many libraries, including PyGame and OpenCV.
+PyGame is a well known library used by python programmers to create video games.
+We have used OpenCV, a library that uses PC camera, to do red color detection. We have used PyGame to take advantage of color detection and apply it in a practical way to a video game.
+
+## The development of the project.
+### description of the phases that led to the construction of the video game.
+First of all we have developed red color detection. Once we have achieved the desired result we have applied it to a white square with PyGame. So, at this point, we were able to move the square left and right by moving a red object left and right.
+After that we have drawn all the items we wanted to use to create the game like cars, bushes, writings and the street.
+Then we replaced the white square with the player's car and put the road as the game background.
+Later we managed to get the movement of all the elements like bushes and enemy cars.
+At this point we managed the turbo with the related writings that this involved.
+Lastly we managed the adaptation of the game according to the resolution of the computer on which it is run and we developed the game menu.
+
+## What we have learned
+### Description of the new skills and abilities
+We learned how to use the OpenCV library.
+We have increased the knowledge of the PyGame library, for example in importing sounds.
+We learned how to create pixel art and manage its use in the PyGame library.
+
+## FAQ 
+### How time do this project taked to you?
+Well, counting the division of tasks, it took us approximately 140 total working hours, so about 35 hours per person.
+### It is difficult to create such a video game
+Personally we did not find great difficulties, even if being able to adapt the dimensions and positions of all the elements for the different windows was not easy.
+
+## How to install the game
+### Install Python 
+Go to this link https://www.python.org/downloads/ and download the last version.
+if you can't download it correctly you can follow this tutorial
+https://www.aranzulla.it/come-installare-python-1210886.html 
+### Install OpenCV an PyGame
+When python is downloaded go to the folder where your python is installed and search for a folder named Sripts (Python\Python39\Scripts). At this point you must copy the path, open your command prompt as amministrator and past the path copied. Now write those two commands:
+python -m pip install pygame --user     To install PyGame
+pip install opencv-python               To install OpenCV
+### Run our code
+Download our game from our repository.
+Go to the folder where you have downloaded our game and copy the path.
+Open your command prompt and write Python (path of the game) StreetHighway.py.
+Enjoy our game!
