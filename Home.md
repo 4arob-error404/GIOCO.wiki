@@ -28,3 +28,13 @@ He has three lives, so, when he gets hit the third time he lose.
 If you're too slow don't worry! We have insert a turbo for you!
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/turbo.png)
+
+You also have a score so you can increase you're ability to play the game. Everytime you pass a row of cars you're score increase of 100, when you get the turbo you're score goes SUPERSONIC!
+
+![](https://github.com/4arob-error404/Immagini/blob/main/punteggio.png)
+
+but before playing you have to choose the settings, so we have created a menu.
+
+
+
+
