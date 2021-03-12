@@ -100,5 +100,15 @@ Well, counting the division of tasks, it took us approximately 140 total working
 Personally we did not find great difficulties, even if being able to adapt the dimensions and positions of all the elements for the different windows was not easy.
 
 ## How to run the game
-Open SpeedHigway.exe.
-Enjoy our game!
+First you have to go to this link: 
+Once you're there you must download SpeedHighway.exe
+When you have downloaded the file open it and enjoy our game!
+
+## Special thanks to...
+IIT (Carlo Canali, Giacinto Barresi)
+
+Associazione Italiana Sclerosi Multipla (Jessica Podda)
+
+Università di Genova (Prof. Riccardo Berta)
+
+Wondertech (Giuseppe Gioco, Ivan Carmosino)
