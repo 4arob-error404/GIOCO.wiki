@@ -66,13 +66,13 @@ When the cars get faster you also need some good reflexes that this game can hel
 this game cannot defeat these diseases, but it can help those affected by them.
 
 ## The team
-La Valle Nicolò: team leader, programmer of the game menu
+La Valle Nicolò: team leader, developer of the game menu
 
-Seimandi Alessandro: programmer of the game that use keyboard arrows
+Seimandi Alessandro: developer of the game that use keyboard arrows
 
-Alladio Michele: programmer of the game with color detection, github updater
+Alladio Michele: developer of the game with color detection, github updater
 
-Forneris Samuele: graphic, programmer of the game menu
+Forneris Samuele: graphic, developer of the game menu
 
 ## Technologies
 ### A friendly description of the used technologies
