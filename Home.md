@@ -84,6 +84,8 @@ We have used OpenCV, a library that uses PC camera, to do red color detection. W
 
 To make all the pixel art we put into the game we used Make 8 bit art: https://make8bitart.com/
 
+![](https://github.com/4arob-error404/Immagini/blob/main/make8Bit.png)
+
 OpenCV: https://opencv.org/
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/opncv.png)
