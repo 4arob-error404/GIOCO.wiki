@@ -67,8 +67,11 @@ this game cannot defeat these diseases, but it can help those affected by them.
 
 ## The team
 La Valle Nicolò: team leader, programmer of the game menu
+
 Seimandi Alessandro: programmer of the game that use keyboard arrows
+
 Alladio Michele: programmer of the game with color detection, github updater
+
 Forneris Samuele: graphic, programmer of the game menu
 
 ## Technologies
