@@ -2,7 +2,7 @@
 ### Description of the new skills and abilities
 We learned how to use the OpenCV library.
 We have increased the knowledge of the PyGame library, for example in importing sounds.
-We learned how to create pixel art and manage its use in the PyGame library.
+We learned how to create pixel arts and manage its use in the PyGame library.
 
 ## FAQ 
 ### How time do this project taked to you?
