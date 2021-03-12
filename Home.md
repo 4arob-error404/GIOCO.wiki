@@ -5,14 +5,6 @@ This project involves the creation of a game that uses player's ability to balan
 By using the Python OpenCV library you can capture red colored objects and use them to make a car moves on the screen through the PyGame library.
 the goal is not to get hit by cars arriving in the opposite direction.
 
-OpenCV: https://opencv.org/
-
-![](https://github.com/4arob-error404/Immagini/blob/main/opncv.png)
-
-PyGame: https://www.pygame.org/news
-
-![](https://github.com/4arob-error404/Immagini/blob/main/download.png)
-
 ### Descrption of internship experience and IIT collaboration.
 The experience carried out in the two weeks of internship allowed us to increase our skills in the use of Python. We discovered a new library: OpenCV, and increase the use of the other library: PyGame.
 we really liked the idea of ​​writing a video game to help the motor skills of people with problems like multiple sclerosis.
@@ -89,6 +81,14 @@ To create this game we have used Python: a programming language.
 Python contains many libraries, including PyGame and OpenCV.
 PyGame is a well known library used by python programmers to create video games.
 We have used OpenCV, a library that uses PC camera, to do red color detection. We have used PyGame to take advantage of color detection and apply it in a practical way to a video game.
+
+OpenCV: https://opencv.org/
+
+![](https://github.com/4arob-error404/Immagini/blob/main/opncv.png)
+
+PyGame: https://www.pygame.org/news
+
+![](https://github.com/4arob-error404/Immagini/blob/main/download.png)
 
 ## The development of the project.
 ### Description of the phases that led to the construction of the video game.
