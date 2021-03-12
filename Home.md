@@ -4,6 +4,7 @@
 This project involves the creation of a game that uses player's ability to balance.
 By using the Python OpenCV library you can capture red colored objects and use them to make a car moves on the screen through the PyGame library.
 the goal is not to get hit by cars arriving in the opposite direction.
+
 OpenCV:
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/opncv.png)
