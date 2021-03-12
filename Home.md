@@ -82,7 +82,7 @@ PyGame is a well known library used by python programmers to create video games.
 We have used OpenCV, a library that uses PC camera, to do red color detection. We have used PyGame to take advantage of color detection and apply it in a practical way to a video game.
 
 ## The development of the project.
-### description of the phases that led to the construction of the video game.
+### Description of the phases that led to the construction of the video game.
 First of all we have developed red color detection. Once we have achieved the desired result we have applied it to a white square with PyGame. So, at this point, we were able to move the square left and right by moving a red object left and right.
 After that we have drawn all the items we wanted to use to create the game like cars, bushes, writings and the street.
 Then we replaced the white square with the player's car and put the road as the game background.
