@@ -1,8 +1,8 @@
 # SPEED HIGHWAY.
 ## The project.
 ### General description.
-This project involves the creation of a game that use the player's ability to balance.
-By using the Python OpenCV library you can capture the red colored objects and use them to make a machine move on the screen through the PyGame library.
+This project involves the creation of a game that uses player's ability to balance.
+By using the Python OpenCV library you can capture red colored objects and use them to make a car moves on the screen through the PyGame library.
 the goal is not to get hit by cars arriving in the opposite direction.
 ### Descrption of internship experience and IIT collaboration.
 The experience carried out in the two weeks of internship allowed us to increase our skills in the use of python. We discovered a new library: OpenCV, and increase the use of the other library: PyGame.
@@ -16,7 +16,7 @@ The player should wear a red marker on the chest and by moving his chest left an
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/immagineGioco.png)
 
-The goal of the player is not to get hit by the car arriving in the opposite direction.
+The goal of the player is not to get hit by the car arriving in the opposite direction. The cars increase their speed
 If the player get hit he lose a life.
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/vita.png)
@@ -29,11 +29,12 @@ If you're too slow don't worry! We have insert a turbo for you!
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/turbo.png)
 
-You also have a score so you can increase you're ability to play the game. Everytime you pass a row of cars you're score increase of 100, when you get the turbo you're score goes SUPERSONIC!
+You also have a score so you can increase you're ability to play the game. Everytime you pass a row of cars your score increase of 100, when you get the turbo your score goes SUPERSONIC!
 
 ![](https://github.com/4arob-error404/Immagini/blob/main/punteggio.png)
 
 We have drawn different cars, so you don't get bored.
+
 ![](https://github.com/4arob-error404/Immagini/blob/main/Ambulanza.png)
 ![](https://github.com/4arob-error404/Immagini/blob/main/giocatore.png)
 ![](https://github.com/4arob-error404/Immagini/blob/main/macchinaAzzurra.png)
@@ -61,7 +62,7 @@ Choose play to start our game, hope you enjoy it!
 ### Objectives and possible applications.
 With our game you can train you're ability to balance. We have created it for people with physical problems like multiple sclerosis, but, in general, it can be used to help people with any other disease that weakens their balancing ability.
 The game have been created also to do physical activity without getting bored.
-When the cars get faster you also need some good reflexes that this game can help develop.
+When the cars get faster you also need some good reflexes that this game can help you develop.
 this game cannot defeat these diseases, but it can help those affected by them.
 
 ## The team
